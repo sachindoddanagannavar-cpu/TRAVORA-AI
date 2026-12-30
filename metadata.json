@@ -1,0 +1,6 @@
+{
+  "name": "TRAVORA AI",
+  "description": "Intelligent AI travel companion for conversational trip planning, personalized itineraries, expense estimation, destination discovery, and weather-aware routes.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

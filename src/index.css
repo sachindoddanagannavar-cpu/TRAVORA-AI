@@ -1,0 +1,152 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-navy-950: #0B1120;
+  --color-navy-900: #111827;
+  --color-navy-850: #161F33;
+  --color-navy-800: #1E293B;
+  --color-accent-blue: #3B82F6;
+  --color-accent-blue-hover: #2563EB;
+  --color-accent-purple: #818CF8;
+}
+
+@layer base {
+  html {
+    background-color: #0B1120;
+    color: #F8FAFC;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom subtle scrollbars for dark navy surfaces */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B1120;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #243049;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Prose formatting inside AI chat markdown responses */
+.travora-prose {
+  color: #E2E8F0;
+  line-height: 1.65;
+  font-size: 0.9375rem;
+}
+
+.travora-prose h1,
+.travora-prose h2,
+.travora-prose h3 {
+  font-family: var(--font-display);
+  color: #F8FAFC;
+  font-weight: 600;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.015em;
+}
+
+.travora-prose h1 { font-size: 1.25rem; }
+.travora-prose h2 { font-size: 1.1rem; }
+.travora-prose h3 { font-size: 1rem; }
+
+.travora-prose p {
+  margin-bottom: 0.75rem;
+}
+
+.travora-prose ul,
+.travora-prose ol {
+  margin-left: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.travora-prose ul { list-style-type: disc; }
+.travora-prose ol { list-style-type: decimal; }
+
+.travora-prose li {
+  margin-bottom: 0.35rem;
+}
+
+.travora-prose strong {
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.travora-prose a {
+  color: #60A5FA;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.travora-prose a:hover {
+  color: #93C5FD;
+}
+
+.travora-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.9rem 0;
+  font-size: 0.875rem;
+}
+
+.travora-prose th,
+.travora-prose td {
+  border-bottom: 1px solid #1E293B;
+  padding: 0.5rem 0.65rem;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+
+.travora-prose th {
+  color: #94A3B8;
+  font-weight: 600;
+}
+
+.travora-prose code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: #1E293B;
+  padding: 0.12rem 0.35rem;
+  border-radius: 0.25rem;
+  color: #E2E8F0;
+}
+
+.travora-prose blockquote {
+  padding: 0.6rem 0.9rem;
+  border: 1px solid #1E293B;
+  background: #111827;
+  border-radius: 0.5rem;
+  color: #CBD5E1;
+  margin: 0.75rem 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
